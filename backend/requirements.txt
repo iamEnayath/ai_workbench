@@ -1,0 +1,7 @@
+# dependencies - bounded to avoid breaking changes
+#Lower bound: minimum version we rely on. Upper bounf: next major version, which may contain breaking changes.
+openai>=1.0.0, <2.0.0
+python-dotenv>=1.0.0, <2.0.0
+fastapi>=0.100.0, <1.0.0
+uvicorn>=0.20.0, <1.0.0
+pydantic>=2.0.0, <3.0.0
